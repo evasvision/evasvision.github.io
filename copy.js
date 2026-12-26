@@ -70,8 +70,6 @@ Object.assign(copy.cs,{"cartoonTitle": "AI animovaný příběh", "cartoonShort"
 Object.assign(copy.en,{"cartoonTitle": "AI cartoon", "cartoonShort": "An animated story about burnout · Independent AI concept", "cartoonMeta": "Video · AI animation · Eva’s Vision own brand", "cartoonVideoLabel": "AI cartoon video: an animated blonde girl in pink pyjamas wakes up exhausted, gets through a workday, turns on airplane mode and ends holding a small flower. Opening title “Vyhoření” (burnout)."});
 // English prices in euros (rate 24.470 CZK, 23 Dec 2026). Numbers beside them are data-eur in index.html.
 Object.assign(copy.en,{
- "pilotTotal": "Individually €214",
- "pilotSaving": "Save €59 (28%)",
  "package0total": "Individually €349",
  "package0saving": "Save €49 (14%)",
  "package1total": "Individually €554",
@@ -85,4 +83,18 @@ Object.assign(copy.en,{
 });
 copy.en.pricingIntro=copy.en.pricingIntro.replace('in Kč','in euros');
 copy.en.revisionBody=copy.en.revisionBody.replace(/250\s*Kč/,'€10').replace(/600\s*Kč/,'€25');
-copy.en.pilotFaqBody=copy.en.pilotFaqBody.replace(/3\s*790\s*Kč/,'€155');
+// Smaller pilot (owner decision, 26 Dec 2026): 2 associative + 1 hero/model + 1 video up to 10 s
+Object.assign(copy.cs,{
+ "pilotItem0": "2× AI foto asociativní",
+ "pilotItem1": "1× AI foto hero/model",
+ "pilotTotal": "Jednotlivě 3 740 Kč",
+ "pilotSaving": "Ušetříte 1 250 Kč (33 %)",
+ "pilotFaqBody": "Pilot je jednorázová první zakázka: 2 asociativní fotky, 1 hero/model fotka a 1 video do 10 s za 2 490 Kč. Je určený pro novou spolupráci. Potom můžete pokračovat měsíčním balíčkem nebo jednotlivými službami."
+});
+Object.assign(copy.en,{
+ "pilotItem0": "2× Associative AI photo",
+ "pilotItem1": "1× AI hero/model photo",
+ "pilotTotal": "Individually €153",
+ "pilotSaving": "Save €53 (35%)",
+ "pilotFaqBody": "The pilot is a one-off first order: 2 associative photos, 1 hero/model photo and 1 video up to 10 s for €100. It is meant for a new collaboration. After that you can continue with a monthly package or individual services."
+});
