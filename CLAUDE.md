@@ -8,6 +8,8 @@ Where this section disagrees with the older notes below, this section wins. The 
 - Portfolio must stay about one screen tall (owner request: no long scrolling through projects). Tabs, then round thumbnails (`assets/thumb/<slug>.webp`, 144 px) that switch projects in place; photos and videos move sideways. A new photo project needs a `.strip`, a `[data-p]` thumbnail and colours `--f`/`--i`; a new video needs a `.film` inside `.films`.
 - Quick access to pricing and contact (owner request): hero buttons, header, and a floating `.quick` bar on phones.
 - Prices: Czech shows Kč, English shows euros (owner request). Each amount in `index.html` has `data-czk` and `data-eur`; totals, savings and FAQ amounts are in the last block of `copy.js`. Euros are fixed, converted at 24.470 (CNB, 2026-12-23), rounded to 5 from €40 up and to 1 below. Change both currencies together.
+- `index.html` loads `style.css`, `copy.js` and `app.js` with `?v=…`. Change that value in every commit that touches them, or returning visitors see new prices with old texts for a while (browser cache).
+- Czech wording: "AI focení", never "fotofocení" (owner correction, 2026-12-26).
 - Order buttons copy a ready message and the link opens Instagram.
 - Under prefers-reduced-motion there is no smooth scrolling and the hero stays still.
 
@@ -86,7 +88,7 @@ Individual services: associative photo 550; hero/model photo 950; video up to 10
 
 PILOT (one-off, first collaboration only): 2 associative + 1 hero/model + 1 video up to 10 s = 2,490 (individually 3,740, save 1,250, 33%); English €100 (individually €153, save €53, 35%). Made smaller and cheaper by the owner on 2026-12-26 (before: 3+2+1 for 3,790). Shown above the packages.
 
-One-off projects (`.oneoff-grid`, placed between the monthly packages and the individual services, owner request 2026-11-03): AI fotofocení for private clients — the client sends a photo, Eva creates 10 AI photos featuring them in any style/setting, 2,490 Kč (`shoot*` keys, FAQ `shootFaqTitle`/`shootFaqBody` states the images are AI-generated); AI animovaný příběh (AI cartoon) on any theme — up to 30 s 4,490, up to 60 s 6,990, characters and story included, voiceover extra (`cartoon*` keys).
+One-off projects (`.oneoff-grid`, placed between the monthly packages and the individual services, owner request 2026-11-03): AI focení for private clients — the client sends a photo, Eva creates 10 AI photos featuring them in any style/setting, 2,490 Kč (`shoot*` keys, FAQ `shootFaqTitle`/`shootFaqBody` states the images are AI-generated); AI animovaný příběh (AI cartoon) on any theme — up to 30 s 4,490, up to 60 s 6,990, characters and story included, voiceover extra (`cartoon*` keys).
 
 Monthly packages (every package mixes photos and video; RÁMEC = photo focus, POHYB = video focus; POHYB costs more because video takes more work (owner request)):
 
