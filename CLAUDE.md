@@ -1,3 +1,18 @@
+# Current design (redesign of 2026-12-26). Read this first
+
+Where this section disagrees with the older notes below, this section wins. The older notes stay for project descriptions, copy rules, pricing facts and hosting.
+
+- Files: `index.html` (markup), `style.css`, `copy.js` (Czech/English `copy` dictionaries; later blocks override earlier ones), `app.js` (behaviour), `lenis.js` (smooth scrolling, MIT, local copy). No build step. `fonts.css` and the old Instrument Serif files are no longer used.
+- Look, as the owner asked: modern, minimal, airy, beautiful to scroll. White, ink #2b1417, one blush #f8dfdb. Headings Unbounded (light), body Manrope. No petals, stars, flower buttons, section numbers or eyebrows.
+- Hero: a soft blurred circle opens into a sharp full-screen photo while scrolling (`--p`, 0 to 1). `assets/hero.webp` is frame-of-mind/closeup with the brand mark removed; keep the AI badge on it.
+- Portfolio must stay about one screen tall (owner request: no long scrolling through projects). Tabs, then round thumbnails (`assets/thumb/<slug>.webp`, 144 px) that switch projects in place; photos and videos move sideways. A new photo project needs a `.strip`, a `[data-p]` thumbnail and colours `--f`/`--i`; a new video needs a `.film` inside `.films`.
+- Quick access to pricing and contact (owner request): hero buttons, header, and a floating `.quick` bar on phones.
+- Prices: Czech shows Kč, English shows euros (owner request). Each amount in `index.html` has `data-czk` and `data-eur`; totals, savings and FAQ amounts are in the last block of `copy.js`. Euros are fixed, converted at 24.470 (CNB, 2026-12-23), rounded to 5 from €40 up and to 1 below. Change both currencies together.
+- Order buttons copy a ready message and the link opens Instagram.
+- Under prefers-reduced-motion there is no smooth scrolling and the hero stays still.
+
+---
+
 # Eva’s Vision — development context
 
 ## Project and editing
